@@ -5,7 +5,7 @@ import difflib
 movies = joblib.load("movies.joblib")
 similarity = joblib.load("similarity.joblib")
 
-
+#run a function to segregate features
 def recommend(movie):
     """Recommends 5 movies based on content similarity."""
     list_of_all_titles = movies['title'].tolist()
