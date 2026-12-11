@@ -1,7 +1,7 @@
 import streamlit as st
 import joblib
 import difflib
-
+ # firt import the data from joblib and then apply filtering and cleaning
 movies = joblib.load("movies.joblib")
 similarity = joblib.load("similarity.joblib")
 
